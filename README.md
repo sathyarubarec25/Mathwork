@@ -2,7 +2,7 @@
 Exploring new technologies, building technical skills, and documenting my learning journey through the BIT Open Hiring Challenge
 # MathWorks-Week1
 
-My learning journey and initial progress in the MathWorks challenge.
+My learning journey and initial progress in the MathWorks challenge
 
 ## About Me
 - Name: Sathyaruba R
